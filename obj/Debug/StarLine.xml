@@ -1,0 +1,176 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+StarLine
+</name>
+</assembly>
+<members>
+<member name="T:StarLine.My.Resources.Resources">
+<summary>
+  Uma classe de recurso de tipo de alta segurança, para pesquisar cadeias de caracteres localizadas etc.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.ResourceManager">
+<summary>
+  Retorna a instância de ResourceManager armazenada em cache usada por essa classe.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.Culture">
+<summary>
+  Substitui a propriedade CurrentUICulture do thread atual para todas as
+  pesquisas de recursos que usam essa classe de recurso de tipo de alta segurança.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.botao_voltar">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.ChatGPT_Image_23_de_set__de_2025__10_59_17">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.hide">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.home_7461016">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:StarLine.My.Resources.Resources.view">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CHAMADASDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CONTADOR_PREFDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.GUICHESDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.USUARIOSDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CHAMADASRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CONTADOR_PREFRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.GUICHESRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.USUARIOSRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CHAMADASRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.CONTADOR_PREFRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.GUICHESRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSet.USUARIOSRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.CHAMADASTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.CONTADOR_PREFTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.GUICHESTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.USUARIOSTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(StarLine.StarlineDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(StarLine.StarlineDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(StarLine.StarlineDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.UpdateAll(StarLine.StarlineDataSet)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:StarLine.StarlineDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+</members>
+</doc>
